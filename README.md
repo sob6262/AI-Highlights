@@ -1,1 +1,1 @@
-# AI-Highlights
+# AI-Highlights of AI Project
